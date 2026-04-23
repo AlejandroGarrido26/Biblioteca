@@ -3,4 +3,6 @@ LOTR las dos torres
 LOTR el retorno del rey
 El Hobbit
 Silmarilion
-
+Libro6
+Libro7
+Libro8
